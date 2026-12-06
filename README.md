@@ -1,5 +1,5 @@
 ## Want to improve this small project
-Any help is appreciate so u think u make som not worthy changes reach out to me , i my slef took source form some random yt channal.
+Any help is appreciate so you think, can make some noteworthy changes reach out to me, i myself took source form some random yt channel.
 
 # FitGrab
 
